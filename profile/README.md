@@ -5,7 +5,7 @@
 
 **Intelligence artificielle et prévention de la récidive d’ulcère du pied diabétique.**
 
-Projet de fin d’études en entreprise (PFEE) — EPITA, majeure Santé & IA, promo 2027.
+Projet de fin d’études en entreprise (PFEE) - EPITA, majeure Santé & IA, promo 2027.
 
 ## À propos
 
