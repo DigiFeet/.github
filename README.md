@@ -1,5 +1,5 @@
-# Digifeet - GitHub organization profile
+# Digifeet - Profile de l'organisation GitHub
 
-The public organization profile content is maintained in [`profile/README.md`](profile/README.md).
+Le profil de l'organisation publique est maintenu dans [`profile/README.md`](profile/README.md).
 
-Logo asset: `assets/`.
+Logo de l'organisation : `assets/PFEE_Logo.png`.
